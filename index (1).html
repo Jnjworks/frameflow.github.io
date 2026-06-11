@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frameflow Studio — Edits that move.</title>
+  <meta name="description" content="Frameflow Studio — cinematic video editing. Short-form, long-form, color grading, and motion graphics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div><div class="grid3d"></div></div>
+
+  <header class="nav">
+    <a href="#hero" class="logo">Frameflow<span>Studio</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-stage" id="heroStage">
+      <div class="hero-inner" data-depth="0">
+        <p class="eyebrow">Cinematic Video Editing</p>
+        <h1 class="hero-title"><span class="line">Edits that</span> <span class="line grad">move.</span></h1>
+        <p class="lead">Punchy short-form, story-driven long-form, and motion graphics engineered to stop the scroll.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View Showreel</a>
+          <a href="#contact" class="btn btn-ghost">Start a project</a>
+        </div>
+      </div>
+      <div class="hero-card hc-1" data-depth="40"></div>
+      <div class="hero-card hc-2" data-depth="70"></div>
+      <div class="hero-card hc-3" data-depth="55"></div>
+    </div>
+    <div class="scroll-hint">scroll</div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="section-head reveal">
+      <h2>Showcase Reel</h2>
+      <p>A curated reel of <strong>editing inspiration</strong> from across the industry. <!-- TODO: replace these in main.js (VIDEOS array) with YOUR own edits once ready. --></p>
+    </div>
+    <div id="portfolio" class="portfolio-grid"></div>
+    <p class="disclaimer">Videos above are publicly available works by their respective creators, shown here as editing inspiration — not original work by Frameflow Studio.</p>
+  </section>
+
+  <section id="services" class="section">
+    <div class="section-head reveal">
+      <h2>What I Do</h2>
+      <p>End-to-end editing tailored to your platform and audience.</p>
+    </div>
+    <div class="cards">
+      <div class="card tilt reveal"><div class="card-icon">⚡</div><h3>Short-form / Reels</h3><p>Fast-paced edits built for TikTok, Reels, and Shorts retention.</p></div>
+      <div class="card tilt reveal"><div class="card-icon">▶</div><h3>YouTube Long-form</h3><p>Story-driven pacing, b-roll, and sound design that keeps viewers watching.</p></div>
+      <div class="card tilt reveal"><div class="card-icon">🎨</div><h3>Color Grading</h3><p>Cinematic looks and consistent color across every shot.</p></div>
+      <div class="card tilt reveal"><div class="card-icon">✨</div><h3>Motion Graphics</h3><p>Custom titles, transitions, and animated elements that pop.</p></div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="about">
+      <div class="about-text reveal">
+        <h2>About</h2>
+        <!-- TODO: replace this bio with your own story. -->
+        <p>I'm a video editor obsessed with rhythm, motion, and storytelling. From viral short-form to polished long-form documentaries, I turn raw footage into edits that hold attention and hit emotionally.</p>
+      </div>
+      <div class="skills reveal">
+        <div class="skill"><span>Premiere Pro</span><div class="bar"><i style="--w:95%"></i></div></div>
+        <div class="skill"><span>After Effects</span><div class="bar"><i style="--w:88%"></i></div></div>
+        <div class="skill"><span>DaVinci Resolve</span><div class="bar"><i style="--w:82%"></i></div></div>
+        <div class="skill"><span>Color Grading</span><div class="bar"><i style="--w:90%"></i></div></div>
+        <div class="skill"><span>Motion Graphics</span><div class="bar"><i style="--w:85%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="contact tilt reveal">
+      <h2>Let's make something that moves.</h2>
+      <!-- TODO: replace email and social links below. -->
+      <a class="btn btn-primary" href="mailto:hello@frameflow.studio">hello@frameflow.studio</a>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Frameflow Studio. Edits that move.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-frame"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
